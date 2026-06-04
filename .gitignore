@@ -20,6 +20,15 @@ project/backend/data/way_of_kings_indexed/
 project/backend/data/way_of_kings.txt
 project/backend/.env
 
+# Vector DB / embeddings artifacts
+**/embeddings/
+**/vectorstore/
+**/vectorstores/
+**/faiss*/
+**/chroma*/
+**/qdrant*/
+**/indexes/
+
 # Local book/text data
 way_of_kings.txt
 way_of_kings_indexed/
