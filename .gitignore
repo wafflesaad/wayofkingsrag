@@ -1,0 +1,38 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Env files
+.env
+.env.*
+
+# Backend artifacts
+project/backend/data/way_of_kings_indexed/
+project/backend/data/way_of_kings.txt
+project/backend/.env
+
+# Local book/text data
+way_of_kings.txt
+way_of_kings_indexed/
+*.epub
+
+# Node/Next
+node_modules/
+.next/
+out/
+dist/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
